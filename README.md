@@ -1,1 +1,3 @@
 # CS624-PE06-Enzo-Nguyen
+
+The user enters information including a city name, a country name, and a currency type. The program receives this data, verifies that all required fields have been filled in, and then saves the information into a list. The application utilizes Tab Navigation to allow the user to switch between main screens, and Stack Navigation to open a detailed view for a specific country. Finally, the program displays the results to the user; for instance, the user can view a list of cities, countries, and the currency associated with each country. Tapping on a country opens a new screen containing detailed information.
